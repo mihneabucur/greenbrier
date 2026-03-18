@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
-import caracalImage from "./caracal.png";
 
 const tabs = [
   { id: "hover", label: "1. Hover scale" },
@@ -98,7 +97,7 @@ function HoverDemo() {
       <div className="demo-center">
         <div className="location-card">
           <div className="location-card__media">
-            <img className="location-card__image" src={caracalImage} alt="Caracal facility" />
+            <img className="location-card__image" src="/img.png" alt="Caracal facility" />
           </div>
 
           <div className="location-card__content">
